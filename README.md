@@ -1,9 +1,10 @@
 # Negation-Aware Sentiment Classification (prototype)
 
+# Streamlit installation tutorial
+https://docs.streamlit.io/get-started/installation/anaconda-distribution
 
 
-
-
+# run in terminal
 # 1
 D:\anaconda\Scripts\activate.bat D:\anaconda
 
