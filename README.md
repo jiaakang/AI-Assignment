@@ -3,6 +3,9 @@
 # Streamlit installation tutorial
 https://docs.streamlit.io/get-started/installation/anaconda-distribution
 
+# or just run the app from link (recommended)
+https://ai-assignment-jhjxmnef9nenyegy3cratr.streamlit.app/
+
 
 # run in terminal
 # 1
